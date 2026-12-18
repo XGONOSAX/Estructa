@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "nombre": "Cemento Portland tipo I",
+    "unidad": "bolsa de 42.5 kg",
+    "precio": 31.9,
+    "stock": 210
+  },
+  {
+    "id": 2,
+    "nombre": "Cemento tipo V",
+    "unidad": "bolsa de 42.5 kg",
+    "precio": 39.5,
+    "stock": 85
+  },
+  {
+    "id": 3,
+    "nombre": "Acero corrugado 1/2",
+    "unidad": "barra de 9 m",
+    "precio": 37.8,
+    "stock": 320
+  },
+  {
+    "id": 4,
+    "nombre": "Acero corrugado 3/8",
+    "unidad": "barra de 9 m",
+    "precio": 22.6,
+    "stock": 420
+  },
+  {
+    "id": 5,
+    "nombre": "Arena gruesa",
+    "unidad": "m³",
+    "precio": 78.0,
+    "stock": 45
+  },
+  {
+    "id": 6,
+    "nombre": "Piedra chancada 1/2",
+    "unidad": "m³",
+    "precio": 95.0,
+    "stock": 36
+  },
+  {
+    "id": 7,
+    "nombre": "Ladrillo King Kong",
+    "unidad": "unidad",
+    "precio": 1.45,
+    "stock": 4200
+  },
+  {
+    "id": 8,
+    "nombre": "Ladrillo de techo 15 cm",
+    "unidad": "unidad",
+    "precio": 3.2,
+    "stock": 930
+  },
+  {
+    "id": 9,
+    "nombre": "Alambre recocido N° 16",
+    "unidad": "kg",
+    "precio": 6.9,
+    "stock": 115
+  },
+  {
+    "id": 10,
+    "nombre": "Clavos de 3 pulgadas",
+    "unidad": "kg",
+    "precio": 7.5,
+    "stock": 66
+  },
+  {
+    "id": 11,
+    "nombre": "Triplay fenólico 18 mm",
+    "unidad": "plancha",
+    "precio": 129.0,
+    "stock": 48
+  },
+  {
+    "id": 12,
+    "nombre": "Tubo PVC de 4 pulgadas",
+    "unidad": "tubo de 3 m",
+    "precio": 34.9,
+    "stock": 95
+  }
+]
